@@ -1,4 +1,6 @@
-# node-hackathon
+# hand-music-demo
+
+Hand- and body-tracked music and visuals in the browser. Built at the NODE "Human in the Loop" hackathon (Dec 4-6 2026) as a team project: [hbeyer1/node-hackathon](https://github.com/hbeyer1/node-hackathon). This copy adds my orchestra modes, play styles, takes and whole-body mode on top of the team's original demo.
 
 Hand-tracked live music. Current state: a single-page latency demo.
 
